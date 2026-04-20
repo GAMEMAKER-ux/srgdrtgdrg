@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сідні Суїні — Візитна картка</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #1e1e2f, #4b3f72);
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .profile-card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 25px;
+      backdrop-filter: blur(15px);
+      max-width: 800px;
+      margin: auto;
+      padding: 30px;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-card:hover {
+      transform: scale(1.01);
+    }
+
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      margin-top: -80px;
+    }
+
+    .info-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+      padding: 15px;
+      transition: 0.3s;
+    }
+
+    .info-card:hover {
+      background: rgba(255,255,255,0.2);
+      transform: translateY(-5px);
+    }
+
+    .btn-custom {
+      background: #ff4c9b;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background: #ff2e83;
+    }
+
+    h2 {
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container mt-5">
+  <div class="profile-card text-center shadow-lg">
+
+    <!-- Фото -->
+    <img src="C:\Users\evgen\OneDrive\Desktop\svyni">
+
+    <!-- Ім'я -->
+    <h2>Сідні Суїні</h2>
+    <p class="text-light">Акторка 🎬</p>
+
+    <!-- Кнопки -->
+    <div class="mb-4">
+      <a href="https://www.instagram.com/sydney_sweeney/" target="_blank" class="btn btn-custom me-2">
+        <i class="bi bi-instagram"></i> Instagram
+      </a>
+      <a href="https://www.imdb.com/name/nm2858875/" target="_blank" class="btn btn-outline-light">
+        <i class="bi bi-film"></i> IMDb
+      </a>
+    </div>
+
+    <!-- Картки інформації -->
+    <div class="row g-3 text-start">
+
+      <div class="col-md-6">
+        <div class="info-card">
+          <h5><i class="bi bi-person"></i> Біографія</h5>
+          <p>
+            Народилася 12 вересня 1997 року в США. З дитинства прагнула стати акторкою.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="info-card">
+          <h5><i class="bi bi-camera-reels"></i> Кар'єра</h5>
+          <p>
+            Відома ролями у <b>Euphoria</b> та <b>The White Lotus</b>.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="info-card">
+          <h5><i class="bi bi-trophy"></i> Досягнення</h5>
+          <p>
+            Номінації на премію Emmy та визнання критиків.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="info-card">
+          <h5><i class="bi bi-stars"></i> Цікаве</h5>
+          <p>
+            Займається продюсуванням і створює власні проєкти.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
